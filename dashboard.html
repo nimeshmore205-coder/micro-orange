@@ -1,29 +1,39 @@
 <!DOCTYPE html><html lang="en"><head>
-<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>microOrange | Dashboard</title><link rel="stylesheet" href="style.css"/></head>
+<meta name="description" content="Monitor compliance metrics, data subject requests, and privacy operations." />
+<meta name="theme-color" content="#ff6a00" />
+<meta property="og:title" content="Compliance Dashboard" />
+<meta property="og:description" content="Monitor compliance metrics, data subject requests, and privacy operations." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="./assets/images/og-image.svg" />
+<meta property="og:url" content="https://microorange-console.vercel.app/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>microOrange | Dashboard</title><link rel="icon" href="./favicon.ico" /><link rel="stylesheet" href="./css/style.css" /></head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="app">
   <aside class="sidebar">
     <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
     <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
     <nav class="nav">
-      <a href="dashboard.html" class="active"><span class="ic">▦</span> Dashboard</a>
-      <a href="application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
-      <a href="consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
-      <a href="exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
-      <a href="consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
-      <a href="privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
-      <a href="audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
-      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+      <a href="./dashboard.html" class="active"><span class="ic">▦</span> Dashboard</a>
+      <a href="./application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="./consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
+      <a href="./exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="./consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="./privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="./audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="./notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
     </nav>
   </aside>
-  <div class="main">
+  <div class="main" id="main-content">
     <header class="topbar">
       <div class="search"><span>⌕</span><input placeholder="Search users, requests, PII records..."/></div>
-      <div class="top-actions"><a href="audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div>
+      <div class="top-actions"><a href="./audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div>
     </header>
     <div class="content">
-      <div class="page-head"><div><h1>Compliance Dashboard</h1><p>DPDP Act overview &bull; Acme Financial Services (Data Fiduciary)</p></div><a href="consent-workflows.html" class="btn brand">+ Run Discovery Scan</a></div>
+      <div class="page-head"><div><h1>Compliance Dashboard</h1><p>DPDP Act overview &bull; Acme Financial Services (Data Fiduciary)</p></div><a href="./consent-workflows.html" class="btn brand">+ Run Discovery Scan</a></div>
       <div class="stat-grid">
         <div class="card stat"><div class="ic-box" style="background:#fff1e6;color:#ff6a00">📝</div><h3>1,248</h3><div class="lbl">Consent Requests</div><div class="trend up">▲ 12.4% this month</div></div>
         <div class="card stat"><div class="ic-box" style="background:#ffe4e6;color:#e11d48">🗑</div><h3>86</h3><div class="lbl">Data Deletion Requests</div><div class="trend down">▼ 3.1% this month</div></div>
@@ -59,5 +69,5 @@
     </div>
   </div>
 </div>
-<script src="app.js"></script>
+<script defer src="./js/app.js"></script>
 </body></html>

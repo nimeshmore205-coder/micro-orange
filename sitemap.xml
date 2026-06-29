@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://microorange-console.vercel.app/</loc></url>
+  <url><loc>https://microorange-console.vercel.app/login.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/dashboard.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/consent.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/application-workflows.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/consent-workflows.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/consent-removal.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/exercise-rights.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/privacy-violations.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/audit-logs.html</loc></url>
+  <url><loc>https://microorange-console.vercel.app/notifications.html</loc></url>
+</urlset>

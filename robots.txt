@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://microorange-console.vercel.app/sitemap.xml
