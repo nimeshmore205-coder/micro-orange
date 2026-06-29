@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>microOrange | Exercise Rights</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
+    <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
+    <nav class="nav">
+      <a href="dashboard.html"><span class="ic">▦</span> Dashboard</a>
+      <a href="application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
+      <a href="exercise-rights.html" class="active"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar"><div class="search"><span>⌕</span><input placeholder="Search requests..."/></div><div class="top-actions"><a href="audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div></header>
+    <div class="content">
+      <div class="page-head"><div><h1>Exercise Rights</h1><p>Data principal rights requests awaiting admin action</p></div></div>
+      <div class="filters"><div class="chip active">All (6)</div><div class="chip">Pending (3)</div><div class="chip">In Progress (1)</div><div class="chip">Closed (2)</div></div>
+      <div class="card">
+        <table><thead><tr><th>Request</th><th>User</th><th>Right</th><th>Field</th><th>Raised</th><th>Status</th><th></th></tr></thead><tbody>
+          <tr><td>#DSR-10293</td><td>Rohan Sharma</td><td>Correction</td><td>Aadhaar Number</td><td>27 Jun 2026</td><td><span class="pill p-pending">Pending</span></td><td><span class="link" onclick="openModal('reqModal')">Review →</span></td></tr>
+          <tr><td>#DSR-10292</td><td>Priya Kapoor</td><td>Data Access</td><td>Full Profile</td><td>26 Jun 2026</td><td><span class="pill p-progress">In Progress</span></td><td><span class="link" onclick="openModal('reqModal')">Review →</span></td></tr>
+          <tr><td>#DSR-10290</td><td>Sneha Mehta</td><td>Withdraw Consent</td><td>Marketing Data</td><td>24 Jun 2026</td><td><span class="pill p-pending">Pending</span></td><td><span class="link" onclick="openModal('reqModal')">Review →</span></td></tr>
+          <tr><td>#DSR-10288</td><td>Vikram Nair</td><td>Deletion</td><td>Entire Account</td><td>22 Jun 2026</td><td><span class="pill p-pending">Pending</span></td><td><span class="link" onclick="openModal('reqModal')">Review →</span></td></tr>
+          <tr><td>#DSR-10291</td><td>Aman Verma</td><td>Deletion</td><td>Transaction Logs</td><td>25 Jun 2026</td><td><span class="pill p-approved">Approved</span></td><td><span class="link" onclick="openModal('reqModal')">View →</span></td></tr>
+          <tr><td>#DSR-10289</td><td>Karan Desai</td><td>Correction</td><td>Email Address</td><td>23 Jun 2026</td><td><span class="pill p-rejected">Rejected</span></td><td><span class="link" onclick="openModal('reqModal')">View →</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal-bg" id="reqModal"><div class="modal">
+  <div style="display:flex;align-items:center"><h2>Review Request &nbsp;<span class="pill p-pending">Pending</span></h2><span class="close-x" onclick="closeModal('reqModal')">✕</span></div>
+  <div class="sub">#DSR-10293 &bull; Correction request by Rohan Sharma</div>
+  <div class="kv"><span>Field</span><div>Aadhaar Number</div></div>
+  <div class="kv"><span>Current (masked)</span><div class="mask">XXXX-XXXX-7421</div></div>
+  <div class="kv"><span>Requested value</span><div class="mask">XXXX-XXXX-9088</div></div>
+  <h2 style="margin-top:18px;font-size:14px">Data located in 4 places</h2>
+  <div class="loc-row"><div class="ic">🗄</div><div><b>customers_db</b><div class="sub" style="margin:0">PostgreSQL &bull; kyc_profiles</div></div></div>
+  <div class="loc-row"><div class="ic">🗄</div><div><b>legacy_crm</b><div class="sub" style="margin:0">MySQL &bull; customer_docs</div></div></div>
+  <div class="loc-row"><div class="ic">☁</div><div><b>support_blob</b><div class="sub" style="margin:0">Azure Blob &bull; attachment</div></div></div>
+  <div class="loc-row"><div class="ic">🪣</div><div><b>kyc_documents</b><div class="sub" style="margin:0">AWS S3 &bull; uploaded PDF</div></div></div>
+  <div style="display:flex;gap:10px;margin-top:20px"><button class="btn brand" style="flex:1" onclick="closeModal('reqModal')">✓ Approve &amp; Notify User</button><button class="btn" style="flex:1" onclick="closeModal('reqModal')">✕ Reject</button></div>
+</div></div>
+<script src="app.js"></script>
+</body></html>

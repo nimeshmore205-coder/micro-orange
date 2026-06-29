@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>microOrange | Privacy Violations</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
+    <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
+    <nav class="nav">
+      <a href="dashboard.html"><span class="ic">▦</span> Dashboard</a>
+      <a href="application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
+      <a href="exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="privacy-violations.html" class="active"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar"><div class="search"><span>⌕</span><input placeholder="Search violations..."/></div><div class="top-actions"><a href="audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div></header>
+    <div class="content">
+      <div class="page-head"><div><h1>Privacy Violations</h1><p>Detected policy breaches &amp; risks requiring remediation</p></div></div>
+      <div class="grid-3">
+        <div class="card stat"><div class="ic-box" style="background:#ffe4e6;color:#e11d48">⚠</div><h3>4</h3><div class="lbl">High Severity</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#fef3c7;color:#d97706">▲</div><h3>9</h3><div class="lbl">Medium Severity</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#dcfce7;color:#16a34a">✓</div><h3>27</h3><div class="lbl">Resolved (30d)</div></div>
+      </div>
+      <div class="filters"><div class="chip active">All</div><div class="chip">High</div><div class="chip">Medium</div><div class="chip">Resolved</div></div>
+      <div class="card">
+        <table><thead><tr><th>ID</th><th>Violation</th><th>Source</th><th>Detected</th><th>Severity</th><th>Status</th></tr></thead><tbody>
+          <tr><td>#PV-401</td><td>Processing after consent withdrawn</td><td>Marketing CRM</td><td>27 Jun 2026</td><td><span class="pill p-high">High</span></td><td><span class="pill p-pending">Open</span></td></tr>
+          <tr><td>#PV-399</td><td>Aadhaar stored unmasked</td><td>legacy_crm</td><td>26 Jun 2026</td><td><span class="pill p-high">High</span></td><td><span class="pill p-progress">Investigating</span></td></tr>
+          <tr><td>#PV-396</td><td>DSR SLA breached (7 days)</td><td>Acme Bank Portal</td><td>25 Jun 2026</td><td><span class="pill p-med">Medium</span></td><td><span class="pill p-pending">Open</span></td></tr>
+          <tr><td>#PV-388</td><td>Data shared beyond stated purpose</td><td>Acme Insurance</td><td>22 Jun 2026</td><td><span class="pill p-high">High</span></td><td><span class="pill p-approved">Resolved</span></td></tr>
+          <tr><td>#PV-380</td><td>Retention period exceeded</td><td>billing_warehouse</td><td>20 Jun 2026</td><td><span class="pill p-med">Medium</span></td><td><span class="pill p-approved">Resolved</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>

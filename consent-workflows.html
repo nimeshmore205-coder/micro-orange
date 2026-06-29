@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>microOrange | Consent Workflows</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
+    <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
+    <nav class="nav">
+      <a href="dashboard.html"><span class="ic">▦</span> Dashboard</a>
+      <a href="application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
+      <a href="exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="consent-workflows.html" class="active"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar"><div class="search"><span>⌕</span><input placeholder="Search workflows..."/></div><div class="top-actions"><a href="audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div></header>
+    <div class="content">
+      <div class="page-head"><div><h1>Consent Workflows</h1><p>The DPDP lifecycle &mdash; from gap assessment to tamper-proof audit</p></div><button class="btn brand">+ New Workflow</button></div>
+      <div class="card"><h2>Active Lifecycle</h2><div class="sub">Standard consent processing flow</div>
+        <div class="flow">
+          <div class="flow-step"><div class="step-num">1</div><b>Gap Assessment</b><p>Identify compliance gaps</p></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><div class="step-num">2</div><b>Discovery</b><p>Scan &amp; classify PII</p></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><div class="step-num">3</div><b>Consent Notice</b><p>Show purpose to user</p></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><div class="step-num">4</div><b>Grant / Deny</b><p>User decides sharing</p></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><div class="step-num">5</div><b>Audit Log</b><p>Tamper-proof record</p></div>
+        </div>
+      </div>
+      <div class="card"><h2>Configured Workflows</h2><div class="sub">Reusable consent flows per purpose</div>
+        <table><thead><tr><th>Workflow</th><th>Trigger</th><th>Steps</th><th>Applications</th><th>Status</th></tr></thead><tbody>
+          <tr><td><b>Trading Onboarding</b></td><td>New account signup</td><td>5</td><td>Acme Securities</td><td><span class="pill p-approved">Live</span></td></tr>
+          <tr><td><b>KYC Re-verification</b></td><td>Annual review</td><td>4</td><td>Acme Bank Portal</td><td><span class="pill p-approved">Live</span></td></tr>
+          <tr><td><b>Marketing Opt-in</b></td><td>Campaign launch</td><td>3</td><td>Marketing CRM</td><td><span class="pill p-pending">Draft</span></td></tr>
+          <tr><td><b>Offline Consent (SMS)</b></td><td>Branch walk-in</td><td>3</td><td>Acme Loans</td><td><span class="pill p-progress">Testing</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>

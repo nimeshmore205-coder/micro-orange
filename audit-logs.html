@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>microOrange | Audit Logs</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
+    <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
+    <nav class="nav">
+      <a href="dashboard.html"><span class="ic">▦</span> Dashboard</a>
+      <a href="application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
+      <a href="exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="audit-logs.html" class="active"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar"><div class="search"><span>⌕</span><input placeholder="Search logs by user, action, hash..."/></div><div class="top-actions"><a href="dashboard.html" class="btn">⇄ Switch to Admin Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div></header>
+    <div class="content">
+      <div class="page-head"><div><h1>Audit &amp; Logs</h1><p>Immutable, tamper-proof record of every consent &amp; data action</p></div><button class="btn">⤓ Export</button></div>
+      <div class="filters"><div class="chip active">Consent History</div><div class="chip">Request History</div><div class="chip">Grievances</div><div class="chip">SLA</div><div class="chip">Notice History</div></div>
+      <div class="card">
+        <table><thead><tr><th>Timestamp</th><th>Actor</th><th>Action</th><th>Object</th><th>Hash</th></tr></thead><tbody>
+          <tr><td>27 Jun 2026, 16:42</td><td>Rohan Sharma</td><td>Consent Granted</td><td>Trading &amp; Settlement</td><td class="mask">0xa91f…3e7c</td></tr>
+          <tr><td>27 Jun 2026, 15:10</td><td>Admin (DPO)</td><td>DSR Approved</td><td>#DSR-10291</td><td class="mask">0x42bd…91aa</td></tr>
+          <tr><td>26 Jun 2026, 11:05</td><td>Sneha Mehta</td><td>Consent Withdrawn</td><td>Marketing Data</td><td class="mask">0x77cf…0d12</td></tr>
+          <tr><td>24 Jun 2026, 14:20</td><td>Priya Kapoor</td><td>Data Access Request</td><td>Full Profile</td><td class="mask">0x9ba2…57e1</td></tr>
+          <tr><td>18 Jun 2026, 09:30</td><td>Walk-in Customer</td><td>Offline Consent</td><td>Loan Processing</td><td class="mask">0x1aee…b4f9</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>

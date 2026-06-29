@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>microOrange | Dashboard</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
+    <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
+    <nav class="nav">
+      <a href="dashboard.html" class="active"><span class="ic">▦</span> Dashboard</a>
+      <a href="application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
+      <a href="exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="search"><span>⌕</span><input placeholder="Search users, requests, PII records..."/></div>
+      <div class="top-actions"><a href="audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div>
+    </header>
+    <div class="content">
+      <div class="page-head"><div><h1>Compliance Dashboard</h1><p>DPDP Act overview &bull; Acme Financial Services (Data Fiduciary)</p></div><a href="consent-workflows.html" class="btn brand">+ Run Discovery Scan</a></div>
+      <div class="stat-grid">
+        <div class="card stat"><div class="ic-box" style="background:#fff1e6;color:#ff6a00">📝</div><h3>1,248</h3><div class="lbl">Consent Requests</div><div class="trend up">▲ 12.4% this month</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#ffe4e6;color:#e11d48">🗑</div><h3>86</h3><div class="lbl">Data Deletion Requests</div><div class="trend down">▼ 3.1% this month</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#dbeafe;color:#2563eb">🗂</div><h3>42,910</h3><div class="lbl">PII Records Found</div><div class="trend up">▲ 8.7% discovered</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#fef3c7;color:#d97706">⚠</div><h3>1,377</h3><div class="lbl">Sensitive Info Fields</div><div class="trend up">▲ 24 newly flagged</div></div>
+      </div>
+      <div class="grid-2">
+        <div class="card"><h2>Data Subject Requests (7 months)</h2><div class="sub">Access, correction, deletion &amp; withdrawal</div>
+          <div class="chart">
+            <div class="bar-col"><div class="bar" style="height:42%"></div><small>Jan</small></div>
+            <div class="bar-col"><div class="bar" style="height:58%"></div><small>Feb</small></div>
+            <div class="bar-col"><div class="bar" style="height:50%"></div><small>Mar</small></div>
+            <div class="bar-col"><div class="bar" style="height:74%"></div><small>Apr</small></div>
+            <div class="bar-col"><div class="bar" style="height:66%"></div><small>May</small></div>
+            <div class="bar-col"><div class="bar" style="height:88%"></div><small>Jun</small></div>
+            <div class="bar-col"><div class="bar" style="height:100%"></div><small>Jul</small></div>
+          </div>
+        </div>
+        <div class="card"><h2>Requests by Type</h2><div class="sub">Principal rights exercised</div>
+          <div class="donut-wrap"><div class="donut"><div class="hole"><div><b>1,420</b><span>Total</span></div></div></div>
+            <div class="legend"><div><span class="key" style="background:#ff6a00"></span> Data Access (46%)</div><div><span class="key" style="background:#2563eb"></span> Correction (25%)</div><div><span class="key" style="background:#16a34a"></span> Deletion (17%)</div><div><span class="key" style="background:#d97706"></span> Withdraw (12%)</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="card"><h2>Recent Data Subject Requests</h2><div class="sub">Latest requests raised by end users</div>
+        <table><thead><tr><th>Request</th><th>User</th><th>Type</th><th>Raised</th><th>SLA</th><th>Status</th></tr></thead><tbody>
+          <tr><td>#DSR-10293</td><td><div class="u-cell"><div class="u-av" style="background:#f87171">RS</div> Rohan Sharma</div></td><td>Correction</td><td>27 Jun 2026</td><td>2d left</td><td><span class="pill p-pending">Pending</span></td></tr>
+          <tr><td>#DSR-10292</td><td><div class="u-cell"><div class="u-av" style="background:#60a5fa">PK</div> Priya Kapoor</div></td><td>Data Access</td><td>26 Jun 2026</td><td>4d left</td><td><span class="pill p-progress">In Progress</span></td></tr>
+          <tr><td>#DSR-10291</td><td><div class="u-cell"><div class="u-av" style="background:#34d399">AV</div> Aman Verma</div></td><td>Deletion</td><td>25 Jun 2026</td><td>Closed</td><td><span class="pill p-approved">Approved</span></td></tr>
+          <tr><td>#DSR-10290</td><td><div class="u-cell"><div class="u-av" style="background:#fbbf24">SM</div> Sneha Mehta</div></td><td>Withdraw</td><td>24 Jun 2026</td><td>1d left</td><td><span class="pill p-pending">Pending</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>

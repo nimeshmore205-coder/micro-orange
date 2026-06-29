@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>microOrange | Application Workflows</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
+    <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
+    <nav class="nav">
+      <a href="dashboard.html"><span class="ic">▦</span> Dashboard</a>
+      <a href="application-workflows.html" class="active"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="consent-removal.html"><span class="ic">👤</span> Consent Removal</a>
+      <a href="exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar"><div class="search"><span>⌕</span><input placeholder="Search applications..."/></div><div class="top-actions"><a href="audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div></header>
+    <div class="content">
+      <div class="page-head"><div><h1>Application Workflows</h1><p>Applications integrated via microOrange IDP and the data each one processes</p></div><button class="btn brand">+ Add Application</button></div>
+      <div class="grid-3">
+        <div class="card stat"><div class="ic-box" style="background:#fff1e6;color:#ff6a00">🗔</div><h3>9</h3><div class="lbl">Connected Applications</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#dbeafe;color:#2563eb">🔌</div><h3>SAML / OIDC</h3><div class="lbl">SSO Protocols</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#dcfce7;color:#16a34a">✓</div><h3>100%</h3><div class="lbl">Consent Mapped</div></div>
+      </div>
+      <div class="card"><h2>Integrated Applications</h2><div class="sub">Each app collects data only for its declared purpose</div>
+        <table><thead><tr><th>Application</th><th>Purpose</th><th>Data Collected</th><th>Protocol</th><th>Active Consents</th><th>Status</th></tr></thead><tbody>
+          <tr><td><b>Acme Securities</b></td><td>Trading &amp; Settlement</td><td><span class="tag">Personal</span><span class="tag">KYC</span><span class="tag">Financial</span></td><td>SAML 2.0</td><td>512</td><td><span class="pill p-approved">Active</span></td></tr>
+          <tr><td><b>Acme Bank Portal</b></td><td>KYC Verification</td><td><span class="tag">Personal</span><span class="tag">Aadhaar</span></td><td>OIDC</td><td>430</td><td><span class="pill p-approved">Active</span></td></tr>
+          <tr><td><b>Acme Insurance</b></td><td>Policy Management</td><td><span class="tag">Personal</span><span class="tag">Health</span></td><td>SAML 2.0</td><td>188</td><td><span class="pill p-approved">Active</span></td></tr>
+          <tr><td><b>Acme Loans</b></td><td>Loan Processing</td><td><span class="tag">Financial</span><span class="tag">Contact</span></td><td>OIDC</td><td>96</td><td><span class="pill p-progress">Onboarding</span></td></tr>
+          <tr><td><b>Marketing CRM</b></td><td>Marketing</td><td><span class="tag">Contact</span><span class="tag">Behaviour</span></td><td>SAML 2.0</td><td>22</td><td><span class="pill p-pending">Review</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>

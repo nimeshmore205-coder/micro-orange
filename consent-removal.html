@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>microOrange | Consent Removal</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-logo">μ</div><div class="brand-text">micro<span>orange</span></div></div>
+    <div class="dpo"><span class="lock">🔒</span><div><b>Data Protection</b><small>Officer</small></div><span class="dpo-badge">DPO</span></div>
+    <nav class="nav">
+      <a href="dashboard.html"><span class="ic">▦</span> Dashboard</a>
+      <a href="application-workflows.html"><span class="ic">🗔</span> Application Workflows</a>
+      <a href="consent-removal.html" class="active"><span class="ic">👤</span> Consent Removal</a>
+      <a href="exercise-rights.html"><span class="ic">🛡</span> Exercise Rights</a>
+      <a href="consent-workflows.html"><span class="ic">🔗</span> Consent Workflows</a>
+      <a href="privacy-violations.html"><span class="ic">⚠</span> Privacy Violations</a>
+      <a href="audit-logs.html"><span class="ic">〽️</span> Audit Logs</a>
+      <a href="notifications.html"><span class="ic">🔔</span> Notifications <span class="reddot"></span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar"><div class="search"><span>⌕</span><input placeholder="Search consent removals..."/></div><div class="top-actions"><a href="audit-logs.html" class="btn">⇄ Switch to Audit Dashboard</a><div class="icon-btn">🔔<span class="dot"></span></div><div class="avatar">AD</div></div></header>
+    <div class="content">
+      <div class="page-head"><div><h1>Consent Removal</h1><p>Withdrawal requests &mdash; when consent is revoked, data processing must stop</p></div></div>
+      <div class="grid-3">
+        <div class="card stat"><div class="ic-box" style="background:#ffe4e6;color:#e11d48">🚫</div><h3>142</h3><div class="lbl">Total Withdrawals</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#fef3c7;color:#d97706">⏳</div><h3>11</h3><div class="lbl">Pending Action</div></div>
+        <div class="card stat"><div class="ic-box" style="background:#dcfce7;color:#16a34a">✓</div><h3>131</h3><div class="lbl">Processed</div></div>
+      </div>
+      <div class="filters"><div class="chip active">All</div><div class="chip">Pending</div><div class="chip">Processed</div></div>
+      <div class="card">
+        <table><thead><tr><th>User</th><th>Application</th><th>Consent Withdrawn</th><th>Requested</th><th>Processing Stopped</th><th>Status</th></tr></thead><tbody>
+          <tr><td>Sneha Mehta</td><td>Marketing CRM</td><td>Marketing Data</td><td>26 Jun 2026</td><td>—</td><td><span class="pill p-pending">Pending</span></td></tr>
+          <tr><td>Karan Desai</td><td>Acme Insurance</td><td>Health Data</td><td>25 Jun 2026</td><td>—</td><td><span class="pill p-progress">In Progress</span></td></tr>
+          <tr><td>Aman Verma</td><td>Acme Bank Portal</td><td>Aadhaar Sharing</td><td>22 Jun 2026</td><td>22 Jun 2026</td><td><span class="pill p-approved">Processed</span></td></tr>
+          <tr><td>Priya Kapoor</td><td>Acme Securities</td><td>Financial Data</td><td>20 Jun 2026</td><td>20 Jun 2026</td><td><span class="pill p-approved">Processed</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>
